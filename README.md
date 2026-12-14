@@ -1,3 +1,5 @@
-# CartPole_RL
+# CartPole with Policy Gradients
 
-RL bot using a policy gradient algorithm for balancing a cartpole. Implemented in Pytorch based on the Hands on Machine Learning book by Aurelien Geron.
+A small PyTorch policy network trained with policy gradients on Gymnasium's CartPole-v1, following Géron's *Hands-On Machine Learning*.
+
+Run `policy_network.ipynb`. Requires torch, gymnasium, numpy.
